@@ -62,11 +62,11 @@ This will:
 
 **Manual (Sequential) Schedule:**
 
-![Manual Gantt Chart](image/manual_output.png)
+![Manual Gantt Chart](https://github.com/KikyoBRV/TaskAlign/blob/experiment/scheduling-algorithm-theory-test/factory_scheduling_experiment/image/manual_output.png)
 
 **GA-Optimized Schedule:**
 
-![GA Gantt Chart](image/ga_output.png)
+![GA Gantt Chart](https://github.com/KikyoBRV/TaskAlign/blob/experiment/scheduling-algorithm-theory-test/factory_scheduling_experiment/image/ga_output.png)
 
 **Performance Comparison:**
 
