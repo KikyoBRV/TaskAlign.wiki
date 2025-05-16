@@ -67,14 +67,14 @@ You have to close each Gantt chart window (manual, then greedy, then GA) in orde
 
 **Manual (Sequential) Schedule:**
 
-![Manual Gantt Chart](image/manual2_output.png)
+![Manual Gantt Chart](https://github.com/KikyoBRV/TaskAlign/blob/main/factory_scheduling_experiment/image/manual2_output.png)
 
 **GA-Optimized Schedule:**
 
-![GA Gantt Chart](image/ga2_output.png)
+![GA Gantt Chart](https://github.com/KikyoBRV/TaskAlign/blob/main/factory_scheduling_experiment/image/ga2_output.png)
 
 **Greedy Schedule:**
-![Greedy Gantt Chart](image/greedy2_output.png)
+![Greedy Gantt Chart](https://github.com/KikyoBRV/TaskAlign/blob/main/factory_scheduling_experiment/image/greedy2_output.png)
 
 **Performance Comparison:**
 
